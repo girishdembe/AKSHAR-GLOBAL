@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Akshar Global",
+  "description": "Akshar Global - Your Partner in Industrial Raw Materials, High Standard Manufacturing Plants, and Agricultural Products",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
